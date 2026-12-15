@@ -82,7 +82,7 @@ FROM (VALUES ('upper'), ('lower'), ('getenv')) t(f);
 
 - A route map is itself an allowlist: a key that is not in the map goes to `'*'`.
 - With `on_block` set to `'error'`, a blocked call stops the query instead of giving `NULL`.
-- The allowlist applies to `apply`, `func_dispatch` and `apply_table`. With `'null'`, a blocked `func_dispatch` route gives `NULL` and a blocked `apply_table` gives no rows.
+- The allowlist applies to `apply`, `func_dispatch` and `apply_table`. With `'null'`, a blocked `apply` or `func_dispatch` route gives `NULL`. A blocked `apply_table` stops the query with a Binder Error, whatever `on_block` says.
 - `func_apply_lock_security()` cannot be undone in that session. Call it after you set the rules.
 - Lock before you run SQL that another person or an agent wrote. Without the lock, that SQL can change the rules.
 

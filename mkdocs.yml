@@ -3,7 +3,7 @@ site_description: Dynamic function application for DuckDB
 site_url: !ENV [READTHEDOCS_CANONICAL_URL, "https://duckdb-func-apply.readthedocs.io/en/latest/"]
 
 repo_name: duckdb_func_apply
-repo_url: https://github.com/your-username/duckdb_func_apply
+repo_url: https://github.com/teaguesterling/duckdb_func_apply
 
 theme:
   name: material
@@ -74,4 +74,4 @@ docs_dir: docs
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/your-username/duckdb_func_apply
+      link: https://github.com/teaguesterling/duckdb_func_apply
