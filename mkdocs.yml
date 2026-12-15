@@ -1,9 +1,9 @@
 site_name: DuckDB FuncApply Extension
 site_description: Dynamic function application for DuckDB
-site_url: https://duckdb-func-apply.readthedocs.io/
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, "https://duckdb-func-apply.readthedocs.io/en/latest/"]
 
 repo_name: duckdb_func_apply
-repo_url: https://github.com/your-username/duckdb_func_apply
+repo_url: https://github.com/teaguesterling/duckdb_func_apply
 
 theme:
   name: material
@@ -32,7 +32,31 @@ nav:
   - Home: index.md
   - API Reference: api.md
   - Examples: examples.md
+  - Recipes:
+      - Overview: recipes/index.md
+      - Table function by name: recipes/call-a-table-function-by-name.md
+      - Function by column: recipes/choose-a-function-by-column.md
   - Limitations: limitations.md
+
+plugins:
+  - search
+  - llmstxt:
+      full_output: llms-full.txt
+      # Listed by name: a "*" pattern also matches the excluded folders.
+      sections:
+        Recipes:
+          - "recipes/*.md"
+        Docs:
+          - "index.md"
+          - "UPDATING.md"
+          - "api.md"
+          - "examples.md"
+          - "limitations.md"
+
+# Working documents, not for readers.
+exclude_docs: |
+  internal/
+  superpowers/
 
 markdown_extensions:
   - pymdownx.highlight:
@@ -50,4 +74,4 @@ docs_dir: docs
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/your-username/duckdb_func_apply
+      link: https://github.com/teaguesterling/duckdb_func_apply
