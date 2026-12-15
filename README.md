@@ -39,6 +39,13 @@ SELECT function_exists('my_custom_func');
 -- Result: true/false
 ```
 
+## Recipes
+
+Short, tested tasks with their input and output:
+
+- [Call a table function by name, with named parameters](docs/recipes/call-a-table-function-by-name.md)
+- [Run a function chosen by a column, with an allowlist](docs/recipes/choose-a-function-by-column.md)
+
 ## Functions
 
 ### `apply(func_name, ...args)`

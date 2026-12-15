@@ -205,7 +205,7 @@ SELECT apply('func--comment', 'x');           -- Error: invalid name
 
 ### Blacklisted Functions
 
-By default, certain dangerous functions may be blacklisted (see [Security](internal/SECURITY_CONFIG_BASED.md) for details):
+By default, certain dangerous functions may be blacklisted (see [Security](https://github.com/teaguesterling/duckdb_func_apply/blob/main/docs/internal/SECURITY_CONFIG_BASED.md) for details):
 
 - `system` - Shell command execution
 - `install` - Extension installation
